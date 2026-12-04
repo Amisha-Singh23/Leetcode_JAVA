@@ -46,6 +46,7 @@ My Java LeetCode journey—consistent problem solving, optimized solutions, and 
 | [1472-design-browser-history](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/1472-design-browser-history/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1652-defuse-the-bomb](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/1652-defuse-the-bomb/) | Easy |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -66,6 +67,7 @@ My Java LeetCode journey—consistent problem solving, optimized solutions, and 
 | [0904-fruit-into-baskets](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1207-unique-number-of-occurrences](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -383,6 +385,7 @@ My Java LeetCode journey—consistent problem solving, optimized solutions, and 
 | ------- | ------- |
 | [0904-fruit-into-baskets](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1652-defuse-the-bomb](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/1652-defuse-the-bomb/) | Easy |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/3258-count-substrings-that-satisfy-k-constraint-i/) | Easy |
 ## Cartesian Tree
 | Problem Name | Difficulty |
