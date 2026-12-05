@@ -35,6 +35,7 @@ My Java LeetCode journey—consistent problem solving, optimized solutions, and 
 | [0883-projection-area-of-3d-shapes](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0883-projection-area-of-3d-shapes/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0908-smallest-range-i](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0908-smallest-range-i/) | Easy |
+| [1004-max-consecutive-ones-iii](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1089-duplicate-zeros](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/1089-duplicate-zeros/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/1217-minimum-cost-to-move-chips-to-the-same-position/) | Easy |
@@ -78,6 +79,7 @@ My Java LeetCode journey—consistent problem solving, optimized solutions, and 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0367-valid-perfect-square](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0367-valid-perfect-square/) | Easy |
 | [0441-arranging-coins](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0441-arranging-coins/) | Easy |
+| [1004-max-consecutive-ones-iii](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Divide and Conquer
@@ -384,6 +386,7 @@ My Java LeetCode journey—consistent problem solving, optimized solutions, and 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0904-fruit-into-baskets](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0904-fruit-into-baskets/) | Medium |
+| [1004-max-consecutive-ones-iii](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1652-defuse-the-bomb](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/1652-defuse-the-bomb/) | Easy |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/3258-count-substrings-that-satisfy-k-constraint-i/) | Easy |
@@ -426,6 +429,7 @@ My Java LeetCode journey—consistent problem solving, optimized solutions, and 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0303-range-sum-query-immutable/) | Easy |
+| [1004-max-consecutive-ones-iii](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
