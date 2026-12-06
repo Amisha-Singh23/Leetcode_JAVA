@@ -20,6 +20,7 @@ My Java LeetCode journey—consistent problem solving, optimized solutions, and 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0169-majority-element](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0217-contains-duplicate/) | Easy |
+| [0239-sliding-window-maximum](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0283-move-zeroes](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0283-move-zeroes/) | Easy |
 | [0303-range-sum-query-immutable](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -369,6 +370,7 @@ My Java LeetCode journey—consistent problem solving, optimized solutions, and 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0239-sliding-window-maximum](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0239-sliding-window-maximum/) | Hard |
 ## Hash Function
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -388,6 +390,7 @@ My Java LeetCode journey—consistent problem solving, optimized solutions, and 
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0239-sliding-window-maximum](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0713-subarray-product-less-than-k](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
@@ -420,6 +423,7 @@ My Java LeetCode journey—consistent problem solving, optimized solutions, and 
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0239-sliding-window-maximum](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0347-top-k-frequent-elements/) | Medium |
 ## Bucket Sort
 | Problem Name | Difficulty |
@@ -439,4 +443,12 @@ My Java LeetCode journey—consistent problem solving, optimized solutions, and 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0005-longest-palindromic-substring/) | Medium |
+## Monotonic Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0239-sliding-window-maximum](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0239-sliding-window-maximum/) | Hard |
+## Range Minimum/Maximum Query
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0239-sliding-window-maximum](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0239-sliding-window-maximum/) | Hard |
 <!---LeetCode Topics End-->
