@@ -39,6 +39,7 @@ My Java LeetCode journey—consistent problem solving, optimized solutions, and 
 | [0682-baseball-game](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0682-baseball-game/) | Easy |
 | [0705-design-hashset](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0705-design-hashset/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0713-subarray-product-less-than-k/) | Medium |
+| [0724-find-pivot-index](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0724-find-pivot-index/) | Easy |
 | [0883-projection-area-of-3d-shapes](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0883-projection-area-of-3d-shapes/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0908-smallest-range-i](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0908-smallest-range-i/) | Easy |
@@ -453,6 +454,7 @@ My Java LeetCode journey—consistent problem solving, optimized solutions, and 
 | [0523-continuous-subarray-sum](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0713-subarray-product-less-than-k/) | Medium |
+| [0724-find-pivot-index](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0724-find-pivot-index/) | Easy |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 ## Manacher
