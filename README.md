@@ -31,6 +31,7 @@ My Java LeetCode journey—consistent problem solving, optimized solutions, and 
 | [0485-max-consecutive-ones](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0496-next-greater-element-i](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0496-next-greater-element-i/) | Easy |
 | [0500-keyboard-row](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0500-keyboard-row/) | Easy |
+| [0523-continuous-subarray-sum](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0598-range-addition-ii](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0598-range-addition-ii/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
@@ -70,6 +71,7 @@ My Java LeetCode journey—consistent problem solving, optimized solutions, and 
 | [0389-find-the-difference](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0389-find-the-difference/) | Easy |
 | [0496-next-greater-element-i](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0496-next-greater-element-i/) | Easy |
 | [0500-keyboard-row](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0500-keyboard-row/) | Easy |
+| [0523-continuous-subarray-sum](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0705-design-hashset](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0705-design-hashset/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0904-fruit-into-baskets/) | Medium |
@@ -121,6 +123,7 @@ My Java LeetCode journey—consistent problem solving, optimized solutions, and 
 | [0445-add-two-numbers-ii](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [0507-perfect-number](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0507-perfect-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0509-fibonacci-number/) | Easy |
+| [0523-continuous-subarray-sum](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0598-range-addition-ii](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0598-range-addition-ii/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0883-projection-area-of-3d-shapes](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0883-projection-area-of-3d-shapes/) | Easy |
@@ -445,6 +448,7 @@ My Java LeetCode journey—consistent problem solving, optimized solutions, and 
 | [0209-minimum-size-subarray-sum](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0303-range-sum-query-immutable/) | Easy |
+| [0523-continuous-subarray-sum](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
@@ -460,4 +464,8 @@ My Java LeetCode journey—consistent problem solving, optimized solutions, and 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0239-sliding-window-maximum/) | Hard |
+## Pigeonhole Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0523-continuous-subarray-sum](https://github.com/Amisha-Singh23/Leetcode_JAVA/tree/main/0523-continuous-subarray-sum/) | Medium |
 <!---LeetCode Topics End-->
